@@ -80,10 +80,10 @@ export default function Skills(){
                         <li><strong>Languages:</strong> Vietnamese(fluent), English(fluent), Spanish(intermediate)</li>
                     </ul>
                 <StyledImgDiv>
-                    <StyledImg src="../../../public/python.jpg" alt="python-icon"/>
-                    <StyledImg src="../../../public/java.jpg" alt="java-icon"/>
-                    <StyledImg src="../../../public/html.jpg" alt="html-icon"/>
-                    <StyledImg src="../../../public/css.jpg" alt="css-icon"/>
+                    <StyledImg src="/python.jpg" alt="python-icon"/>
+                    <StyledImg src="/java.jpg" alt="java-icon"/>
+                    <StyledImg src="/html.jpg" alt="html-icon"/>
+                    <StyledImg src="/css.jpg" alt="css-icon"/>
                 </StyledImgDiv>
                 </StyledDetail>      
             </StyledComDiv>
