@@ -52,7 +52,7 @@ export default function Home(){
      <StyledMain>
         <StyledH3>Home</StyledH3>
         <StyledComDiv>
-            <StyledImg src="../../../public/3x4.jpg" alt="Khai Duc Pham"/>
+            <StyledImg src="/3x4.jpg" alt="Khai Duc Pham"/>
             <StyledP>My name is Khai Duc Pham, and I am a Computer Science student at Boston University.
             Passionate about software development and problem-solving, with hands-on experience from internships and hackathons. 
             Skilled in Python, Java, JavaScript, etc and eager to contribute to innovative projects</StyledP>
